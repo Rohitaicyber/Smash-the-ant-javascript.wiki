@@ -3,7 +3,7 @@ Welcome to the Smash-the-ant-javascript wiki!
 ### **Steps to play the game:**
 
 Step 1 : Download the zip
-![](file:///D:/Github/Clone%20or%20download.png)
+![t](file:///D:/Github/Clone%20or%20download.png)
 Step 2 : Extract it
 
 Step 3 : Go to this Website 👉👉 : Click this [👉👉👉LINK👈👈👈](https://chrome.google.com/webstore/detail/web-server-for-chrome/ofhbbkphhbklhfoeikjpcbhemlocgigb/related) and click add to chrome.
