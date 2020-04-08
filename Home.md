@@ -1,6 +1,6 @@
 
 
-# **Steps to play the game:**
+# **Steps to play the game with your own web server:**
 
 ## Step 1 : Download the zip
 
